@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.width {
+  width: calc(100% - 10px);
+}
